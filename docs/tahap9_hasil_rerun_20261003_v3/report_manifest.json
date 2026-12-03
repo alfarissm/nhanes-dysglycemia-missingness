@@ -1,0 +1,54 @@
+{
+  "created_at_utc": "2026-10-03T11:26:39+00:00",
+  "reporting_version": "v3_editorial_revision",
+  "purpose": "Reporting tables and figures only; no cohort/model/training output was changed.",
+  "temporal_evaluation_label": "exploratory_temporal_test",
+  "source_files": {
+    "cohort": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\data\\processed\\rerun_20260921\\nhanes_analytic_cohort_v0_1.csv",
+      "sha256": "546d240402e3d72c116b3e31051267fd9cae6a8a4096dab3156c08a95a0c957e"
+    },
+    "primary_metrics": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\results\\rerun_20260921_primary\\temporal_metrics.csv",
+      "sha256": "fda1a3e6e6eafa0456141a1eb9f2c7d1a3a197982520d282f98dfc9238c11df9"
+    },
+    "primary_bootstrap": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\results\\rerun_20260921_primary\\bootstrap_confidence_intervals_exploratory_temporal_test.csv",
+      "sha256": "8d9f1669371fcf76786983cb55e6e2235b31bb159abacdf58440a1ad52a48c06"
+    },
+    "primary_ess": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\results\\rerun_20260921_primary\\stage8_ipw_weight_ess.csv",
+      "sha256": "a669754ab347eeba9d0f356399a19dc41b6236076baba477a15cdffa3f03c124"
+    },
+    "primary_quintiles": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\results\\rerun_20260921_primary\\stage8_risk_score_quintiles.csv",
+      "sha256": "f2c2f19cd2c2cef5d1dd2ace8fcbf3993aeca2b984b07137978fb8bcdd109719"
+    },
+    "strict_metrics": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\results\\rerun_20260923_strict_pregnancy\\temporal_metrics.csv",
+      "sha256": "8115a7dc3ebefaabbe7d6d60e4b311fa0a22993cc41d543e8f04a514ff06d56d"
+    },
+    "outcome_metrics": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\results\\rerun_20260923_diabetes_hba1c_6_5\\temporal_metrics.csv",
+      "sha256": "c2ea1596d336b9aadc2ac69e9450a88739f35727f2f0996f23d1cdd532e24143"
+    },
+    "benchmark_metrics": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\results\\rerun_20260923_unpenalized_logistic_benchmark\\temporal_metrics.csv",
+      "sha256": "14993851176ee8db2fd00d5e996015609e31783e34ad221ebd63e1b3f9cabd49"
+    }
+  },
+  "files": [
+    "README.md",
+    "figure_01_coverage_temporal.png",
+    "figure_02_auroc_common_complete_case.png",
+    "figure_03_risk_quintile_event_rate.png",
+    "figure_04_robustness_auroc.png",
+    "report_manifest.json",
+    "table_01_cohort_split.csv",
+    "table_02_primary_temporal_strategy_scored.csv",
+    "table_03_primary_common_complete_case.csv",
+    "table_04_ipw_ess_temporal.csv",
+    "table_05_sensitivity_benchmark.csv",
+    "table_06_risk_quintile_event_rate_temporal.csv"
+  ]
+}

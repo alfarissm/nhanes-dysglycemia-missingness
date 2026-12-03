@@ -1,0 +1,65 @@
+{
+  "protocol_version": "analysis_v0.2",
+  "created_at_utc": "2026-09-23T04:22:33+00:00",
+  "cohort_path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\data\\processed\\rerun_20260921\\nhanes_analytic_cohort_v0_1.csv",
+  "quick_smoke_test": false,
+  "target": "dysglycemia_hba1c_5_7",
+  "strict_pregnancy_sensitivity": true,
+  "predictors": [
+    "age_years",
+    "sex_code",
+    "race_ethnicity_code",
+    "education_code",
+    "income_to_poverty_ratio",
+    "bmi",
+    "waist_cm",
+    "systolic_bp_mean",
+    "diastolic_bp_mean",
+    "hypertension_history_code",
+    "ever_smoked_code"
+  ],
+  "reduced_predictors": [
+    "age_years",
+    "sex_code",
+    "race_ethnicity_code",
+    "education_code",
+    "hypertension_history_code",
+    "ever_smoked_code"
+  ],
+  "ipw_auxiliary_predictors": [
+    "age_years",
+    "sex_code",
+    "race_ethnicity_code"
+  ],
+  "n_imputations": 20,
+  "n_folds": 5,
+  "seed": 20260915,
+  "hyperparameters": {
+    "C": 0.1,
+    "l1_ratio": 0.1
+  },
+  "development_tuning_auroc": 0.7790596699309562,
+  "thresholds": {
+    "cca": 0.2621377863855615,
+    "mi": 0.2660900082164762,
+    "ipw": 0.26274135132217147,
+    "ipw_trimmed": 0.2626803003496727,
+    "reduced": 0.24850928483142457
+  },
+  "development_complete_case_rate": 0.8520507432485018,
+  "development_ipw_weight_summary": {
+    "minimum": 0.9212377415302686,
+    "maximum": 1.1874270542178271,
+    "mean": 1.0000102738753434
+  },
+  "development_ipw_trimmed_weight_summary": {
+    "minimum": 0.9244198663488749,
+    "maximum": 1.1322178193392183,
+    "mean": 0.999840975208253,
+    "trim_bounds": [
+      0.9244198663488749,
+      1.1322178193392183
+    ]
+  },
+  "temporal_test_note": "Exploratory temporal evaluation; no tuning decisions may be derived from this period."
+}

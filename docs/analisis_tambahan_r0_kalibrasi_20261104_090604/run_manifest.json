@@ -1,0 +1,168 @@
+{
+  "started_at": "2026-11-04T02:09:41.936457+00:00",
+  "status": "post_hoc_exploratory_after_primary_results_seen",
+  "bootstrap": {
+    "method": "ordinary_participant_percentile",
+    "stratify_outcome": false,
+    "n_replicates": 1000,
+    "seed": 20261104,
+    "fixed_model_predictions_threshold": true
+  },
+  "input_files": {
+    "manifest": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\results\\rerun_20260921_primary\\run_manifest.json",
+      "sha256": "7dd8b59b0e2b8e8319b559fb83cc4e2b90b9b8fa6850d0c49591197587e3d464"
+    },
+    "predictions": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\results\\rerun_20260921_primary\\predictions_exploratory_temporal_test.csv",
+      "sha256": "18f7be82268d09385b4290d599f2b9a836a291806de2ef55201850c20a77fd9d"
+    },
+    "metrics": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\results\\rerun_20260921_primary\\temporal_metrics.csv",
+      "sha256": "fda1a3e6e6eafa0456141a1eb9f2c7d1a3a197982520d282f98dfc9238c11df9"
+    },
+    "cohort": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\data\\processed\\rerun_20260921\\nhanes_analytic_cohort_v0_1.csv",
+      "sha256": "546d240402e3d72c116b3e31051267fd9cae6a8a4096dab3156c08a95a0c957e"
+    },
+    "metric_source": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\scripts\\run_temporal_missingness_experiment.py",
+      "sha256": "470275b7250f6da3f4e695a41267541b21f0df88cbfdfba6fb7e77e6b9bd3779"
+    },
+    "script": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\scripts\\evaluate_incomplete_cases_calibration.py",
+      "sha256": "eb97a9a2c1dfb42fd071ad8d2f0a2a509822876ebde399b0fe6c34891c12a396"
+    },
+    "protocol": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\docs\\analisis_tambahan_r0_kalibrasi_20261104_090604\\PROTOKOL_TAMBAHAN.md",
+      "sha256": "6e88e4dc624f7ace3e15ea07962df037058ac653a6f9114f00f908f89695e7e1"
+    }
+  },
+  "completed_at": "2026-11-04T02:09:55.785071+00:00",
+  "target": "dysglycemia_hba1c_5_7",
+  "mi_threshold": 0.2656301555210833,
+  "training_or_imputation_refit": false,
+  "calibration_diagnostic_regressions_refit_per_bootstrap": true,
+  "calibration_bins": "within_model_population_quantiles_max_10",
+  "curve_intervals": "pointwise_binomial_Wilson_95_percent_not_simultaneous",
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.2.6",
+    "pandas": "2.3.2",
+    "scikit_learn": "1.7.1",
+    "matplotlib": "3.10.6"
+  },
+  "validation": {
+    "unique_and_matched_IDs": true,
+    "outcomes_match_cohort": true,
+    "R_matches_predictor_missingness": true,
+    "existing_MI_primary_metrics_match": true,
+    "primary_inputs_preserved": true,
+    "all_bootstrap_metrics_have_1000_valid_replicates": true,
+    "confusion_counts_R0_verified": true,
+    "all_calibration_bins_account_for_participants_and_events": true,
+    "warnings": {}
+  },
+  "summaries": [
+    {
+      "population": "all_eligible",
+      "participants": 4698,
+      "events": 1387,
+      "threshold": 0.2656301555210833,
+      "TP": 1138,
+      "FN": 249,
+      "FP": 1423,
+      "TN": 1888,
+      "auroc": 0.7525519030859317,
+      "auprc": 0.514334822543193,
+      "brier_score": 0.1768172398610925,
+      "calibration_intercept": -0.1614311282703351,
+      "calibration_slope": 0.9604047248011399,
+      "sensitivity": 0.8204758471521268,
+      "specificity": 0.5702204771972214,
+      "ppv": 0.44435767278406874,
+      "npv": 0.8834815161441273,
+      "event_rate": 0.2952320136228182,
+      "mean_prediction": 0.3196477972430119,
+      "mean_prediction_minus_event_rate": 0.0244157836201937
+    },
+    {
+      "population": "R1_complete",
+      "participants": 3869,
+      "events": 1130,
+      "threshold": 0.2656301555210833,
+      "TP": 921,
+      "FN": 209,
+      "FP": 1158,
+      "TN": 1581,
+      "auroc": 0.756597427521833,
+      "auprc": 0.5174457325343668,
+      "brier_score": 0.17431948466981115,
+      "calibration_intercept": -0.12111167722650194,
+      "calibration_slope": 1.004283534628501,
+      "sensitivity": 0.8150442477876106,
+      "specificity": 0.5772179627601315,
+      "ppv": 0.443001443001443,
+      "npv": 0.8832402234636871,
+      "event_rate": 0.2920651331093306,
+      "mean_prediction": 0.31371634341214305,
+      "mean_prediction_minus_event_rate": 0.021651210302812474
+    },
+    {
+      "population": "R0_incomplete",
+      "participants": 829,
+      "events": 257,
+      "threshold": 0.2656301555210833,
+      "TP": 217,
+      "FN": 40,
+      "FP": 265,
+      "TN": 307,
+      "auroc": 0.7339596201463906,
+      "auprc": 0.5142974805904741,
+      "brier_score": 0.18847443507830317,
+      "calibration_intercept": -0.2935060153750355,
+      "calibration_slope": 0.8105570893818697,
+      "sensitivity": 0.8443579766536965,
+      "specificity": 0.5367132867132867,
+      "ppv": 0.45020746887966806,
+      "npv": 0.8847262247838616,
+      "event_rate": 0.3100120627261761,
+      "mean_prediction": 0.34733030010384575,
+      "mean_prediction_minus_event_rate": 0.03731823737766965
+    }
+  ],
+  "output_files": [
+    {
+      "path": "calibration_bins.csv",
+      "sha256": "2ed62c35c440ff45956245f10ef54a8c952c0d63d84ae38af0cea3b476b975e5"
+    },
+    {
+      "path": "execution_plan.json",
+      "sha256": "a14b4403fa335fb973f7a5a08cf7c1f03b74514023574d6022628155992e4544"
+    },
+    {
+      "path": "figure_05_calibration_temporal.pdf",
+      "sha256": "bece09816247f7b2c1a9c0396862eebf0cc8454d254f9826034fd217584b2343"
+    },
+    {
+      "path": "figure_05_calibration_temporal.png",
+      "sha256": "a2bd52f1ca91757fbfd846eeaebf8d029549f63367ea3cc6117bd90193770a51"
+    },
+    {
+      "path": "mi_bootstrap_confidence_intervals.csv",
+      "sha256": "cace4e7707daf6f5890ce70832ef01aed2b339a06df3f2a023e0f6544ec5012f"
+    },
+    {
+      "path": "mi_bootstrap_replicates.csv",
+      "sha256": "acfd9d6ef38799007e9865ba3cb90ed70c2d9f1d17db58be48fe578902b1492f"
+    },
+    {
+      "path": "mi_population_summary.csv",
+      "sha256": "cab19179b616f336d425e3d4c1634dfadd9fb6c93c905a1523efa68a986f4b0c"
+    },
+    {
+      "path": "PROTOKOL_TAMBAHAN.md",
+      "sha256": "6e88e4dc624f7ace3e15ea07962df037058ac653a6f9114f00f908f89695e7e1"
+    }
+  ]
+}

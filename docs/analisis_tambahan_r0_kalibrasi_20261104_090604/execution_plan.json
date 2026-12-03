@@ -1,0 +1,41 @@
+{
+  "started_at": "2026-11-04T02:09:41.936457+00:00",
+  "status": "post_hoc_exploratory_after_primary_results_seen",
+  "bootstrap": {
+    "method": "ordinary_participant_percentile",
+    "stratify_outcome": false,
+    "n_replicates": 1000,
+    "seed": 20261104,
+    "fixed_model_predictions_threshold": true
+  },
+  "input_files": {
+    "manifest": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\results\\rerun_20260921_primary\\run_manifest.json",
+      "sha256": "7dd8b59b0e2b8e8319b559fb83cc4e2b90b9b8fa6850d0c49591197587e3d464"
+    },
+    "predictions": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\results\\rerun_20260921_primary\\predictions_exploratory_temporal_test.csv",
+      "sha256": "18f7be82268d09385b4290d599f2b9a836a291806de2ef55201850c20a77fd9d"
+    },
+    "metrics": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\results\\rerun_20260921_primary\\temporal_metrics.csv",
+      "sha256": "fda1a3e6e6eafa0456141a1eb9f2c7d1a3a197982520d282f98dfc9238c11df9"
+    },
+    "cohort": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\data\\processed\\rerun_20260921\\nhanes_analytic_cohort_v0_1.csv",
+      "sha256": "546d240402e3d72c116b3e31051267fd9cae6a8a4096dab3156c08a95a0c957e"
+    },
+    "metric_source": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\scripts\\run_temporal_missingness_experiment.py",
+      "sha256": "470275b7250f6da3f4e695a41267541b21f0df88cbfdfba6fb7e77e6b9bd3779"
+    },
+    "script": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\scripts\\evaluate_incomplete_cases_calibration.py",
+      "sha256": "eb97a9a2c1dfb42fd071ad8d2f0a2a509822876ebde399b0fe6c34891c12a396"
+    },
+    "protocol": {
+      "path": "D:\\skripsi\\pivot_missingness_disglikemia_nhanes\\docs\\analisis_tambahan_r0_kalibrasi_20261104_090604\\PROTOKOL_TAMBAHAN.md",
+      "sha256": "6e88e4dc624f7ace3e15ea07962df037058ac653a6f9114f00f908f89695e7e1"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "protocol_version": "analysis_v0.1",
+  "created_at_utc": "2026-09-21T02:47:49+00:00",
+  "source": "official NHANES XPT files",
+  "raw_dir": "D:\\skripsi\\eksperimen_skrining_diabetes_nhanes\\data\\raw",
+  "cycles": [
+    "2011_2012",
+    "2013_2014",
+    "2015_2016",
+    "2017_2020",
+    "2021_2023"
+  ],
+  "output_file": "nhanes_analytic_cohort_v0_1.csv",
+  "participants": 24141,
+  "unique_participant_ids": 24141,
+  "predictors": [
+    "age_years",
+    "sex_code",
+    "race_ethnicity_code",
+    "education_code",
+    "income_to_poverty_ratio",
+    "bmi",
+    "waist_cm",
+    "systolic_bp_mean",
+    "diastolic_bp_mean",
+    "hypertension_history_code",
+    "ever_smoked_code"
+  ],
+  "outcomes": [
+    "dysglycemia_hba1c_5_7",
+    "diabetes_hba1c_6_5"
+  ],
+  "period_summary": [
+    {
+      "analysis_split": "development",
+      "participants": 12939,
+      "dysglycemia_events_hba1c_5_7": 4044,
+      "diabetes_events_hba1c_6_5": 386,
+      "complete_case_primary_panel": 11013
+    },
+    {
+      "analysis_split": "locking_validation",
+      "participants": 6504,
+      "dysglycemia_events_hba1c_5_7": 2244,
+      "diabetes_events_hba1c_6_5": 227,
+      "complete_case_primary_panel": 5033
+    },
+    {
+      "analysis_split": "exploratory_temporal_test",
+      "participants": 4698,
+      "dysglycemia_events_hba1c_5_7": 1387,
+      "diabetes_events_hba1c_6_5": 116,
+      "complete_case_primary_panel": 3869
+    }
+  ],
+  "predictor_missingness": {
+    "age_years": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "sex_code": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "race_ethnicity_code": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "education_code": {
+      "missing_count": 16,
+      "missing_rate": 0.0006627728760200489
+    },
+    "income_to_poverty_ratio": {
+      "missing_count": 2585,
+      "missing_rate": 0.10707924278198915
+    },
+    "bmi": {
+      "missing_count": 285,
+      "missing_rate": 0.01180564185410712
+    },
+    "waist_cm": {
+      "missing_count": 1068,
+      "missing_rate": 0.04424008947433826
+    },
+    "systolic_bp_mean": {
+      "missing_count": 1199,
+      "missing_rate": 0.04966654239675241
+    },
+    "diastolic_bp_mean": {
+      "missing_count": 1199,
+      "missing_rate": 0.04966654239675241
+    },
+    "hypertension_history_code": {
+      "missing_count": 21,
+      "missing_rate": 0.0008698893997763141
+    },
+    "ever_smoked_code": {
+      "missing_count": 20,
+      "missing_rate": 0.0008284660950250611
+    }
+  },
+  "survey_weight_note": "Survey-design columns are retained for a later verified sensitivity analysis; they are not used by the primary unweighted prediction analysis."
+}
